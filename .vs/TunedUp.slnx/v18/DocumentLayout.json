@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\TunedUp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\teacherprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\teacherprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\tab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\tab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\tuning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\tuning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\favoritesong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\favoritesong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\practicesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\practicesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.core\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9061158F-15E1-4291-9BD6-DE46AE5B798F}|TunedUp.Core\\TunedUp.Core.csproj|solutionrelative:tunedup.core\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02C74B5E-B967-4715-8922-021D13E4FF6C}|TunedUp.Presentation\\TunedUp.Presentation.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02C74B5E-B967-4715-8922-021D13E4FF6C}|TunedUp.Presentation\\TunedUp.Presentation.csproj|solutionrelative:tunedup.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E884C18-5B6C-4A34-BE04-05E69A970639}|TunedUp.DataAccess\\TunedUp.DataAccess.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E884C18-5B6C-4A34-BE04-05E69A970639}|TunedUp.DataAccess\\TunedUp.DataAccess.csproj|solutionrelative:tunedup.dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F3529F-03CB-4359-B29F-525E3CF41AAB}|TunedUp.Business\\TunedUp.Business.csproj|c:\\users\\user\\source\\repos\\tunedup\\tunedup.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F3529F-03CB-4359-B29F-525E3CF41AAB}|TunedUp.Business\\TunedUp.Business.csproj|solutionrelative:tunedup.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Song.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Song.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Song.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Song.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:44:13.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Lesson.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Lesson.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Lesson.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:12:05.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PracticeSession.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\PracticeSession.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\PracticeSession.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\PracticeSession.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\PracticeSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:15:04.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tab.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Tab.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Tab.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Tab.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Tab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:45:53.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\TeacherProfile.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\TeacherProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\TeacherProfile.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\TeacherProfile.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:09:18.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tuning.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Tuning.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Tuning.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Tuning.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Tuning.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:49:10.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\AppUser.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:51:42.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FavoriteSong.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\FavoriteSong.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\FavoriteSong.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\FavoriteSong.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\FavoriteSong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:50:57.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Genre.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Genre.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Genre.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:47:49.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Course.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:11:51.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Artist.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Artist.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Artist.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Artist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:45:41.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseAuditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Common\\BaseAuditableEntity.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Common\\BaseAuditableEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Common\\BaseAuditableEntity.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Common\\BaseAuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:26:59.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "TunedUp.Core\\Entities\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Core\\Entities\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "TunedUp.Core\\Entities\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:26:30.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "TunedUp.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Presentation\\Program.cs",
+              "RelativeToolTip": "TunedUp.Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:20:53.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.DataAccess\\Class1.cs",
+              "RelativeDocumentMoniker": "TunedUp.DataAccess\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.DataAccess\\Class1.cs",
+              "RelativeToolTip": "TunedUp.DataAccess\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:20:08.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Business\\Class1.cs",
+              "RelativeDocumentMoniker": "TunedUp.Business\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TunedUp\\TunedUp.Business\\Class1.cs",
+              "RelativeToolTip": "TunedUp.Business\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T18:19:10.129Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

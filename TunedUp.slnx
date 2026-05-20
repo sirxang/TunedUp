@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TunedUp.Business/TunedUp.Business.csproj" />
+  <Project Path="TunedUp.Core/TunedUp.Core.csproj" />
+  <Project Path="TunedUp.DataAccess/TunedUp.DataAccess.csproj" />
+  <Project Path="TunedUp.Presentation/TunedUp.Presentation.csproj" />
+</Solution>
